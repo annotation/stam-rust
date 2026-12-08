@@ -1,0 +1,22 @@
+name: Test
+on:
+  push:
+    branches: [main]
+jobs:
+  test:
+    runs-on: codeberg-tiny
+    container: alpine:latest
+    defaults:
+      run:
+        shell: sh
+    steps:
+      - name: Install dependencies
+        run: |
+          apk add --no-cache git cargo nodejs
+        #^-- nodejs is needed for the checkout runner
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Test
+        run: |
+          cargo test

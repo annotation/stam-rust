@@ -4,6 +4,7 @@
 
 [![Crate](https://img.shields.io/crates/v/stam.svg)](https://crates.io/crates/stam)
 [![Docs](https://docs.rs/stam/badge.svg)](https://docs.rs/stam/)
+[![Codeberg build](https://codeberg.org/proycon/stam-rust/badges/workflows/test.yaml/badge.svg?branch=master)](https://codeberg.org/proycon/stam-rust/actions)
 [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 ![Technology Readiness Level 8/9 - Complete - Technology complete and qualified, released for all end-users in scholarly environments.](https://w3id.org/research-technology-readiness-levels/Level8Complete.svg)
 
